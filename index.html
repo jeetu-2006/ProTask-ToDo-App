@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProTask - To Do App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <div>
+                <h1>ProTask</h1>
+                <p>Manage your daily tasks efficiently.</p>
+            </div>
+            <button id="themeToggle">🌙</button>
+        </header>
+
+        <div class="task-summary">
+            <div class="summary-card">
+                <h3 id="totalTasks">0</h3>
+                <p>Total Tasks</p>
+            </div>
+            <div class="summary-card">
+                <h3 id="pendingTasks">0</h3>
+                <p>Pending</p>
+            </div>
+            <div class="summary-card">
+                <h3 id="completedTasks">0</h3>
+                <p>Completed</p>
+            </div>
+        </div>
+
+        <section class="task-form">
+            <h2>Add New Task</h2>
+
+            <form id="taskForm">
+                <input type="text" id="taskInput"
+                    placeholder="Enter your task..." required>
+
+                <input type="date" id="taskDate">
+
+                <button type="submit" id="submitBtn">Add Task</button>
+            </form>
+        </section>
+
+        <section class="task-section">
+
+            <div class="task-heading">
+                <h2>My Tasks</h2>
+                <input type="text" id="searchInput"
+                    placeholder="Search tasks...">
+            </div>
+
+            <div class="filters">
+                <button class="filter active" data-filter="all">All</button>
+                <button class="filter" data-filter="pending">Pending</button>
+                <button class="filter" data-filter="completed">Completed</button>
+            </div>
+
+            <div id="taskList"></div>
+
+        </section>
+
+        <footer>
+            <p>© 2026 ProTask | Designed with HTML, CSS & JavaScript</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
